@@ -1,4 +1,4 @@
-import {multiplicar, dividir } from './3-calculadoraParte2.js';
+import {multiplicar, dividir } from './3-calculadoraParte2.mjs';
  //const calculadora = require(`./2-calculadoraParte1`)
  
  console.log(`Hola Mundo desde Node.js`);
@@ -11,4 +11,4 @@ import {multiplicar, dividir } from './3-calculadoraParte2.js';
  //console.log('Sumamos dos numeros: ', calculadora.sumar(20,35))
  //console.log('Restamos dos numeros: ', calculadora.restar(20,235))
  console.log('Multiplicamos dos numeros: ', multiplicar(5,35))
- console.log('Dividimos dos numeros: ', dividir(20,235))
+ console.log('Dividimos dos numeros: ', dividir(220,35))

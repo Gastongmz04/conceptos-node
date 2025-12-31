@@ -9,5 +9,5 @@
   "keywords": ["commonjs", "ES", "module "],
   "author": "Gaston Gomez",
   "license": "ISC",
-  "type": "module"
+  "type": "commonjs"
 }
