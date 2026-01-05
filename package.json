@@ -6,8 +6,15 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["commonjs", "ES", "module "],
+  "keywords": [
+    "commonjs",
+    "ES",
+    "module "
+  ],
   "author": "Gaston Gomez",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "colors": "^1.4.0"
+  }
 }
